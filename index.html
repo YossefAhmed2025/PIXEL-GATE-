@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Pixel Gate - Strategic Media Solutions & World-Class Imaging. A World-Class Media House in the MENA region.">
+    <meta name="keywords"
+        content="media house, photography, video production, event management, media consultancy, MENA">
+    <title>Pixel Gate - Strategic Media Solutions & World-Class Imaging</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./Images/logo-icon.png">
+    <link rel="apple-touch-icon" href="./Images/logo-icon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Background Animation -->
+    <div class="bg-animation">
+        <div class="grid-overlay"></div>
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+
+        <!-- Navigation -->
+        <nav id="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="./Images/logo-icon.png" alt="Pixel Gate Logo" class="logo-img">
+                    <span class="logo-text">PIXEL GATE</span>
+                </div>
+
+                <div class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="active" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                    <li><a href="services.html" data-en="Services" data-ar="الخدمات">Services</a></li>
+                    <li><a href="#capabilities" data-en="Work Shots" data-ar="لقطات الأعمال">Work Shots</a></li>
+                    <li><a href="services.html#events" data-en="Events" data-ar="الفعاليات">Events</a></li>
+                    <li><a href="services.html#media-buying" data-en="Media Buying" data-ar="الإعلانات">Media Buying</a></li>
+                    <li><a href="services.html#technical" data-en="Tech" data-ar="التقنية">Tech</a></li>
+                    <li><a href="#clients" data-en="Partners" data-ar="شركاؤنا">Partners</a></li>
+                    <li><a href="team.html" data-en="Team" data-ar="الفريق">Team</a></li>
+                    <li><a href="#contact" data-en="Contact" data-ar="تواصل معنا">Contact</a></li>
+                </ul>
+
+                <!-- Language Toggle -->
+                <button class="lang-toggle" id="langToggle" title="Switch Language">
+                    <span class="lang-text">AR</span>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="home" class="hero-fullscreen visible">
+            <!-- Background Video with Gradient Overlay -->
+            <div class="hero-background">
+                <div class="hero-bg-embed">
+                    <iframe
+                        src="https://player.vimeo.com/video/1160199274?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;background=1&amp;autoplay=1&amp;muted=1&amp;loop=1"
+                         title="hero-bg"
+                         class="hero-bg-image"
+                        allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+                <div class="hero-gradient-overlay"></div>
+            </div>
+
+            <!-- Hero Content -->
+            <div class="hero-main-content">
+                <p class="hero-welcome" data-en="Welcome to" data-ar="مرحباً بك في">Welcome to</p>
+
+                <div class="hero-logo-large">
+                    <img src="./Images/logo.png" alt="Pixel Gate" class="hero-logo-img">
+                </div>
+
+                <p class="hero-tagline" data-en="YOUR GATEWAY TO A PIXEL PERFECT FUTURE"
+                    data-ar="بوابتك إلى مستقبل مثالي">" YOUR <strong class="highlight-gate">GATE</strong>WAY TO A <strong
+                        class="highlight-pixel">PIXEL</strong>
+                    PERFECT FUTURE "</p>
+
+                <div class="hero-typewriter">
+                    <span data-en="We offer " data-ar="نقدم ">We offer </span>
+                    <span class="typewriter-text" id="typewriter"></span>
+                    <span class="typewriter-cursor">|</span>
+                </div>
+
+                <div class="cta-buttons">
+                    <a href="#contact" class="cta-button" data-en="Keep in Touch" data-ar="تواصل معنا">Keep in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mission Section with Dynamic Background -->
+        <section id="mission" class="mission-section visible">
+            <div class="mission-logo-bg"></div>
+            <div class="container">
+                <div class="mission-content">
+                    <p class="mission-text">
+                        <span class="mission-brand" data-en="PIXEL GATE" data-ar="PIXEL GATE">PIXEL GATE</span><br><span data-en=" is a specialized multimedia media consulting firm that elevates your media presence to stellar heights. We specialize in delivering full-spectrum media solutions" data-ar=" هي شركة استشارات إعلامية متخصصة تعمل على رفع مستوى وجودك الإعلامي إلى درجات عالية. نحن متخصصون في تقديم حلول إعلامية شاملة"> is a specialized multimedia media consulting firm that elevates your media presence to stellar heights. We specialize in delivering full-spectrum media solutions</span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Highlights Section -->
+        <section id="capabilities" class="visible">
+            <div class="section-header">
+                <div class="section-label" data-en="Our Work" data-ar="أعمالنا">Our Work</div>
+                <h2 class="section-title" data-en="Highlights" data-ar="أبرز الأعمال">Work Shots</h2>
+                <p class="section-description" data-en="World-class equipment & expert team"
+                    data-ar="إلق نظره على أخر أعمالنا">Take A Look At Our Latest Work</p>
+            </div>
+
+            <div class="highlights-masonry-grid">
+                <!-- Large Card 1 - Interial -->
+                <div class="highlight-card highlight-large">
+                    <div class="highlight-image">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9Nq8rzGMsZGyiW4NOuQKCmV5ASajTUrB2tY1wI" alt="Interial" loading="lazy">
+                        <div class="highlight-overlay"></div>
+                    </div>
+                    <div class="highlight-gallery" hidden>
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9Ns6h9YveTmLPUQx6RoHZMvJewI1AyptGKrzjB" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NwaudyT1ud8Gnb0ChwsDXk5AtgjrB4LWZ6vPO" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NUhPZB6ekPZuz3NDi6alXgQJcLbxAhkw1d4v9" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9Nu2xyMOm7sl9KmeQyzqgbxavFE2AV0d1DnXPH" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NpauYQbIpchUoXkiWrnYJCISwT5LGtR9m4EP1" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NqUP2TEsZGyiW4NOuQKCmV5ASajTUrB2tY1wI" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NjpNiURkHlU4QerIvMuHcKtw8qi0pbL1mzByJ" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9Nh8N6DoWjQZDHClSPphOvq503Waezu6TRdG9X" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NhPQ4YseWjQZDHClSPphOvq503Waezu6TRdG9" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NWQj2iQzPKv8flYj39NpQ7mk0LaoZWJEiI6bS" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NAfeCpnYpjlxQY0RLCihMAZ4veT98gSJNPaHn" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NiQgOEZug5LeWdKA2pYxCyujrGk7MFPTUOQNm" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NyFn0MTrVheldCQmwsW0kEaHpKGZY8N4OAM2v" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NHnrkbXyw2TA9tFoNp6biKIYg4PrQJfDzSVHd" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NzsmI08PlgZfUIH8nSrVFyaOG67LYKvdi1qpC" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9N3Lt3ppSBNP9tO1V05mjHYkUsCTvFMEZiuQfW" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NVPPPGnAN5EtJv4Qgzi6Vp3Ua7nlychZ21rBS" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9N5qfOjc2sRQrqe9uxnmGdwkXAObz4vTEZfWcL" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NA25UTj8YpjlxQY0RLCihMAZ4veT98gSJNPaH" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NelDm5EVAGWDUnJ6qMlKxipSzk0r5T42LfOIP" alt="" loading="lazy">
+                    </div>
+                    <div class="highlight-content">
+                        <h4 data-en="Interial" data-ar="Interial">Interial</h4>
+                    </div>
+                </div>
+
+                <!-- XLarge Card 1 - بالعافيه -->
+                <div class="highlight-card highlight-xlarge">
+                    <div class="highlight-image">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9Nz0d49aPlgZfUIH8nSrVFyaOG67LYKvdi1qpC" alt="بالعافيه" loading="lazy">
+                        <div class="highlight-overlay"></div>
+                    </div>
+                    <div class="highlight-gallery" hidden>
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NDlf2R9yThZr2ydHwW6n8IFQtcxUzb3D9kVJe" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9N1oQTMTxO86PJfVZDb5pRdug2iTULoAEIcvHt" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NMhve8WUB6qAEv8ZjFdz4M93XtY7f5TgHCbJQ" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9Nb9keI4dk932nhvFJUQSwc1lLG4epuaAdtrfD" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9Njv7dEJHlU4QerIvMuHcKtw8qi0pbL1mzByJj" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NucfVcKFm7sl9KmeQyzqgbxavFE2AV0d1DnXP" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9N9BfDJv3OP1X8v47pb0IMVdfUkEFDCjHsyAGt" alt="" loading="lazy">
+                    </div>
+                    <div class="highlight-content">
+                        <h4 data-en="بالعافيه" data-ar="بالعافيه">بالعافيه</h4>
+                    </div>
+                </div>
+
+                <!-- Tall Card 1 - Fear -->
+                <div class="highlight-card highlight-tall">
+                    <div class="highlight-image">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9N8uEeLoLtt8dUEu2sZ6nN7yQXbYIfhmpgTVel" alt="Fear" loading="lazy">
+                        <div class="highlight-overlay"></div>
+                    </div>
+                    <div class="highlight-gallery" hidden>
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NsAHkvOFeTmLPUQx6RoHZMvJewI1AyptGKrzj" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NXc1RoMpmwfYuBCeW3yE2RxkqvcLK4Uznslto" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9N1fQVRgxO86PJfVZDb5pRdug2iTULoAEIcvHt" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NP0bhExGXn6pTK4w3SFWINsBLQhVuZtv5yDHk" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9N3XzHq2SBNP9tO1V05mjHYkUsCTvFMEZiuQfW" alt="" loading="lazy">
+                    </div>
+                    <div class="highlight-content">
+                        <h4 data-en="Fear" data-ar="Fear">Fear</h4>
+                    </div>
+                </div>
+
+                <!-- Medium Card 1 - Mohammed Fouad -->
+                <div class="highlight-card highlight-medium">
+                    <div class="highlight-image">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9N7iCwVmN6TSrFab4xMKIXHVUizEdpe20vRWs1" alt="Mohammed Fouad" loading="lazy">
+                        <div class="highlight-overlay"></div>
+                    </div>
+                    <div class="highlight-gallery" hidden>
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9Nd4pmsnfPFKQG9zInDAfiXC7Hq6oJBTmeZRMN" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NHVUf35Xyw2TA9tFoNp6biKIYg4PrQJfDzSVH" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NzV85JOPlgZfUIH8nSrVFyaOG67LYKvdi1qpC" alt="" loading="lazy">
+                    </div>
+                    <div class="highlight-content">
+                        <h4 data-en="Mohammed Fouad" data-ar="Mohammed Fouad">Mohammed Fouad</h4>
+                    </div>
+                </div>
+
+                <!-- Small Card 1 - Leoki -->
+                <div class="highlight-card highlight-small">
+                    <div class="highlight-image">
+                        <div class="vimeo-card-embed vimeo-fit" aria-label="Leoki">
+                            <iframe
+                                src="https://player.vimeo.com/video/1161648406?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1"
+                                frameborder="0"
+                                allow="autoplay; fullscreen; picture-in-picture"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                title="Leoki"
+                                loading="lazy"></iframe>
+                        </div>
+                        <div class="highlight-overlay"></div>
+                    </div>
+                    <div class="highlight-content">
+                        <h4 data-en="Leoki" data-ar="Leoki">Leoki</h4>
+                    </div>
+                </div>
+
+                <!-- XLarge Card 2 - West Eleven -->
+                <div class="highlight-card highlight-xlarge">
+                    <div class="highlight-image">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NucASjTWm7sl9KmeQyzqgbxavFE2AV0d1DnXP" alt="West Eleven" loading="lazy">
+                        <div class="highlight-overlay"></div>
+                    </div>
+                    <div class="highlight-gallery" hidden>
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NS6aH5RwR1Or4hvcUZLI9ip0sk3tSuxQ8PyFW" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NaL8PGs5TQhm8y4BdvGgewzZqsSoWnxt2IiUF" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NB44fjZcbwd1kVMcXnAKDP6TetijFgRvqIOE7" alt="" loading="lazy">
+                    </div>
+                    <div class="highlight-content">
+                        <h4 data-en="West Eleven" data-ar="West Eleven">West Eleven</h4>
+                    </div>
+                </div>
+
+                <!-- Tall Card 2 - Sportivo -->
+                <div class="highlight-card highlight-tall">
+                    <div class="highlight-image">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NIg6EBySF80mYFXJ6xkr5sOc2PinRwouVNHqQ" alt="Sportivo" loading="lazy">
+                        <div class="highlight-overlay"></div>
+                    </div>
+                    <div class="highlight-gallery" hidden>
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NZEiL29jOrKHyBFiPJeu59mNhcf4dL1xC0Sgs" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NUghl6kPZuz3NDi6alXgQJcLbxAhkw1d4v9CV" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NOXPuQS76M9cSIh2dlGsRVHFpTwbWztaYJuvC" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NbmhDfNdk932nhvFJUQSwc1lLG4epuaAdtrfD" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NSrf2TCwR1Or4hvcUZLI9ip0sk3tSuxQ8PyFW" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9N3Ea24oSBNP9tO1V05mjHYkUsCTvFMEZiuQfW" alt="" loading="lazy">
+                    </div>
+                    <div class="highlight-content">
+                        <h4 data-en="Sportivo" data-ar="Sportivo">Sportivo</h4>
+                    </div>
+                </div>
+
+                <!-- Medium Card 2 - DR.Ahmed Saeed -->
+                <div class="highlight-card highlight-medium">
+                    <div class="highlight-image">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NmHlOyAB3HreW0pnJsPDTh5zoc9yuwLSUbxZG" alt="DR.Ahmed Saeed" loading="lazy">
+                        <div class="highlight-overlay"></div>
+                    </div>
+                    <div class="highlight-gallery" hidden>
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NUPm9awkPZuz3NDi6alXgQJcLbxAhkw1d4v9C" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NiHkjoAug5LeWdKA2pYxCyujrGk7MFPTUOQNm" alt="" loading="lazy">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9N8QzkAvtt8dUEu2sZ6nN7yQXbYIfhmpgTVelx" alt="" loading="lazy">
+                    </div>
+                    <div class="highlight-content">
+                        <h4 data-en="DR.Ahmed Saeed" data-ar="DR.Ahmed Saeed">DR.Ahmed Saeed</h4>
+                    </div>
+                </div>
+
+                <!-- Large Card 2 - NOUVIQUE -->
+                <div class="highlight-card highlight-large">
+                    <div class="highlight-image">
+                        <div class="vimeo-card-embed vimeo-fit" aria-label="NOUVIQUE">
+                            <iframe
+                                src="https://player.vimeo.com/video/1161648500?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1"
+                                frameborder="0"
+                                allow="autoplay; fullscreen; picture-in-picture"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                title="NOUVIQUE"
+                                loading="lazy"></iframe>
+                        </div>
+                        <div class="highlight-overlay"></div>
+                    </div>
+                    <div class="highlight-content">
+                        <h4 data-en="NOUVIQUE" data-ar="NOUVIQUE">NOUVIQUE</h4>
+                    </div>
+                </div>
+
+                <!-- Small Card 2 - MarFear -->
+                <div class="highlight-card highlight-small">
+                    <div class="highlight-image">
+                        <img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NyTwYbanrVheldCQmwsW0kEaHpKGZY8N4OAM2" alt="MarFear" loading="lazy">
+                        <div class="highlight-overlay"></div>
+                    </div>
+                    <div class="highlight-content">
+                        <h4 data-en="MarFear" data-ar="MarFear">MarFear</h4>
+                    </div>
+                </div>
+
+                <!-- Medium Card 3 - John&Co -->
+                <div class="highlight-card highlight-medium">
+                    <div class="highlight-image">
+                        <div class="vimeo-card-embed vimeo-fit" aria-label="John&amp;Co">
+                            <iframe
+                                src="https://player.vimeo.com/video/1161640128?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1"
+                                frameborder="0"
+                                allow="autoplay; fullscreen; picture-in-picture"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                title="John&amp;Co"
+                                loading="lazy"></iframe>
+                        </div>
+                        <div class="highlight-overlay"></div>
+                    </div>
+                    <div class="highlight-content">
+                        <h4 data-en="John&amp;Co" data-ar="John&amp;Co">John&amp;Co</h4>
+                    </div>
+                </div>
+
+                <!-- Small Card 3 - Dido -->
+                <div class="highlight-card highlight-small">
+                    <div class="highlight-image">
+                        <div class="vimeo-card-embed vimeo-fit" aria-label="Dido">
+                            <iframe
+                                src="https://player.vimeo.com/video/1161643694?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1"
+                                frameborder="0"
+                                allow="autoplay; fullscreen; picture-in-picture"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                title="Dido"
+                                loading="lazy"></iframe>
+                        </div>
+                        <div class="highlight-overlay"></div>
+                    </div>
+                    <div class="highlight-content">
+                        <h4 data-en="Dido" data-ar="Dido">Dido</h4>
+                    </div>
+                </div>
+
+                <!-- Small Card 4 - AGMD -->
+                <div class="highlight-card highlight-small">
+                    <div class="highlight-image">
+                        <div class="vimeo-card-embed vimeo-fit" aria-label="AGMD">
+                            <iframe
+                                src="https://player.vimeo.com/video/1160824967?background=1&autoplay=1&muted=1&loop=1&controls=0&title=0&byline=0&portrait=0&dnt=1"
+                                frameborder="0"
+                                allow="autoplay; fullscreen; picture-in-picture"
+                                referrerpolicy="strict-origin-when-cross-origin"
+                                title="AGMD"
+                                loading="lazy"></iframe>
+                        </div>
+                        <div class="highlight-overlay"></div>
+                    </div>
+                    <div class="highlight-content">
+                        <h4 data-en="AGMD" data-ar="AGMD">AGMD</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Capture Section -->
+        <section class="capture-section visible">
+            <h2 class="capture-title">
+                <span class="en">Capture Every Moment With Us</span>
+                <span class="ar">نوثق كل لحظة معًا</span>
+            </h2>
+            <div class="videos-grid">
+                <div class="video-card"><iframe src="https://player.vimeo.com/video/1161545375?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" allow="autoplay; fullscreen" loading="lazy"></iframe></div>
+                <div class="video-card"><iframe src="https://player.vimeo.com/video/1161555335?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" allow="autoplay; fullscreen" loading="lazy"></iframe></div>
+                <div class="video-card"><iframe src="https://player.vimeo.com/video/1161556336?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" allow="autoplay; fullscreen" loading="lazy"></iframe></div>
+                <div class="video-card"><iframe src="https://player.vimeo.com/video/1161564032?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" allow="autoplay; fullscreen" loading="lazy"></iframe></div>
+                <div class="video-card"><iframe src="https://player.vimeo.com/video/1161564932?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" allow="autoplay; fullscreen" loading="lazy"></iframe></div>
+                <div class="video-card"><iframe src="https://player.vimeo.com/video/1161566803?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" allow="autoplay; fullscreen" loading="lazy"></iframe></div>
+                <div class="video-card"><iframe src="https://player.vimeo.com/video/1161568352?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" allow="autoplay; fullscreen" loading="lazy"></iframe></div>
+                <div class="video-card"><iframe src="https://player.vimeo.com/video/1161569591?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" allow="autoplay; fullscreen" loading="lazy"></iframe></div>
+                <div class="video-card"><iframe src="https://player.vimeo.com/video/1161582604?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" allow="autoplay; fullscreen" loading="lazy"></iframe></div>
+                <div class="video-card"><iframe src="https://player.vimeo.com/video/1161590272?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" allow="autoplay; fullscreen" loading="lazy"></iframe></div>
+                <div class="video-card"><iframe src="https://player.vimeo.com/video/1161592877?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" allow="autoplay; fullscreen" loading="lazy"></iframe></div>
+                <div class="video-card"><iframe src="https://player.vimeo.com/video/1161594203?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1" allow="autoplay; fullscreen" loading="lazy"></iframe></div>
+            </div>
+        </section>
+
+        <!-- Explore More Section -->
+        <section class="preview-section visible">
+            <div class="section-header">
+                <div class="section-label" data-en="Explore More" data-ar="اكتشف المزيد">Explore More</div>
+                <h2 class="section-title" data-en="What We Also Offer" data-ar="ما نقدمه أيضاً">What We Also Offer</h2>
+                <p class="section-description" data-en="Discover our full range of services"
+                    data-ar="اكتشف مجموعتنا الكاملة من الخدمات">Discover our full range of services</p>
+            </div>
+
+            <div class="preview-grid">
+                <!-- Our Services -->
+                <a href="services.html" class="preview-card">
+                    <div class="preview-card-image">
+                        <img src="Images/video-production.jpg" alt="Our Services" loading="lazy">
+                        <div class="preview-card-overlay"></div>
+                    </div>
+                    <div class="preview-card-body">
+                        <div class="preview-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+                            </svg>
+                        </div>
+                        <h3 data-en="Our Services" data-ar="خدماتنا">Our Services</h3>
+                        <p data-en="Photography, video production, branding and more"
+                           data-ar="تصوير، إنتاج فيديو، هوية تجارية والمزيد">Photography, video production, branding and more</p>
+                        <span class="preview-arrow" data-en="Explore &rarr;" data-ar="&larr; اكتشف">Explore &rarr;</span>
+                    </div>
+                </a>
+
+                <!-- Event Management -->
+                <a href="services.html#events" class="preview-card">
+                    <div class="preview-card-image">
+                        <img src="Images/event-management.jpg" alt="Event Management" loading="lazy">
+                        <div class="preview-card-overlay"></div>
+                    </div>
+                    <div class="preview-card-body">
+                        <div class="preview-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                <line x1="16" y1="2" x2="16" y2="6"/>
+                                <line x1="8" y1="2" x2="8" y2="6"/>
+                                <line x1="3" y1="10" x2="21" y2="10"/>
+                            </svg>
+                        </div>
+                        <h3 data-en="Event Management" data-ar="إدارة الفعاليات">Event Management</h3>
+                        <p data-en="Creating unforgettable experiences from concept to execution"
+                           data-ar="نصنع تجارب لا تُنسى من الفكرة إلى التنفيذ">Creating unforgettable experiences from concept to execution</p>
+                        <span class="preview-arrow" data-en="Explore &rarr;" data-ar="&larr; اكتشف">Explore &rarr;</span>
+                    </div>
+                </a>
+
+                <!-- Media Buying -->
+                <a href="services.html#media-buying" class="preview-card">
+                    <div class="preview-card-image">
+                        <img src="Images/media-consultancy.jpg" alt="Media Buying" loading="lazy">
+                        <div class="preview-card-overlay"></div>
+                    </div>
+                    <div class="preview-card-body">
+                        <div class="preview-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 20V10M18 20V4M6 20v-4"/>
+                            </svg>
+                        </div>
+                        <h3 data-en="Media Buying" data-ar="شراء الإعلانات">Media Buying</h3>
+                        <p data-en="Strategic ad placement across all platforms that maximizes your ROI"
+                           data-ar="توظيف إعلاني استراتيجي عبر جميع المنصات يعظم عائد الاستثمار">Strategic ad placement across all platforms that maximizes your ROI</p>
+                        <span class="preview-arrow" data-en="Explore &rarr;" data-ar="&larr; اكتشف">Explore &rarr;</span>
+                    </div>
+                </a>
+
+                <!-- Technical Team -->
+                <a href="services.html#technical" class="preview-card">
+                    <div class="preview-card-image">
+                        <img src="Images/editing-suite.jpg" alt="Technical Team" loading="lazy">
+                        <div class="preview-card-overlay"></div>
+                    </div>
+                    <div class="preview-card-body">
+                        <div class="preview-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <polyline points="16 18 22 12 16 6"/>
+                                <polyline points="8 6 2 12 8 18"/>
+                                <line x1="14" y1="4" x2="10" y2="20"/>
+                            </svg>
+                        </div>
+                        <h3 data-en="Technical Team" data-ar="الفريق التقني">Technical Team</h3>
+                        <p data-en="Innovative developers building digital excellence with cutting-edge technologies"
+                           data-ar="مطورون مبتكرون يبنون التميز الرقمي بأحدث التقنيات">Innovative developers building digital excellence with cutting-edge technologies</p>
+                        <span class="preview-arrow" data-en="Explore &rarr;" data-ar="&larr; اكتشف">Explore &rarr;</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Clients/Partners Section -->
+        <section id="clients" class="visible">
+            <div class="section-header">
+                <div class="section-label" data-en="Our Partners" data-ar="شركاؤنا">Our Partners</div>
+                <h2 class="section-title" data-en="Trusted By" data-ar="موثوق من قبل">Trusted By</h2>
+                <p class="section-description" data-en="Proud to work with industry leaders"
+                    data-ar="فخورون بالعمل مع رواد الصناعة">Proud to work with industry leaders</p>
+            </div>
+
+            <div class="clients-grid">
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NuHMdbAm7sl9KmeQyzqgbxavFE2AV0d1DnXPH" alt="Purex" loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9N6MJK8p9K3ixU4TmWk0eMLPbJGfudFArcXCRz" alt="NOUVIQUE" loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NOp5Jh976M9cSIh2dlGsRVHFpTwbWztaYJuvC" alt="الغزالى" loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9Ncl1GLJEFMX1mTR7ijlULovCWtzZOAcV6sIhq" alt="العزبى" loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9N8QUkvWtt8dUEu2sZ6nN7yQXbYIfhmpgTVelx" alt="MERCEDES" loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NAKJV95YpjlxQY0RLCihMAZ4veT98gSJNPaHn" alt="FREA" loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NPkn2gDGXn6pTK4w3SFWINsBLQhVuZtv5yDHk" alt="John & Co." loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NShV2QWwR1Or4hvcUZLI9ip0sk3tSuxQ8PyFW" alt="الشباب و الرياضه" loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NpEHCzAIpchUoXkiWrnYJCISwT5LGtR9m4EP1" alt="Sporivo" loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9Nqd5aeEsZGyiW4NOuQKCmV5ASajTUrB2tY1wI" alt="الدمياطى" loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NDaaU8HryThZr2ydHwW6n8IFQtcxUzb3D9kVJ" alt="HNU" loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NUtMuROkPZuz3NDi6alXgQJcLbxAhkw1d4v9C" alt="DIDO" loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9N1fyThgxO86PJfVZDb5pRdug2iTULoAEIcvHt" alt="Shawermer" loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NTcUfa3oRS1sXefnjUV5JINpqbzoLmMYFQBkd" alt="Biety" loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NdlOl4DfPFKQG9zInDAfiXC7Hq6oJBTmeZRMN" alt="Creativity Design" loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9Nc0bQi2aEFMX1mTR7ijlULovCWtzZOAcV6sIh" alt="Smart Building" loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NfeesVaxqOaR9NkjXAyMqHFDIlVBn8K5WGxYi" alt="Sohba" loading="lazy"></div></div>
+                <div class="client-item"><div class="client-circle"><img src="https://b0d5rtabvy.ufs.sh/f/f9cxV1qOaR9NwoXk2Q1ud8Gnb0ChwsDXk5AtgjrB4LWZ6vPO" alt="Sugary Touch" loading="lazy"></div></div>
+            </div>
+        </section>
+
+        <!-- Meet The Team CTA -->
+        <a href="team.html" class="team-cta visible">
+            <div class="team-cta-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/>
+                    <circle cx="9" cy="7" r="4"/>
+                    <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+                </svg>
+            </div>
+            <div class="team-cta-text">
+                <h3 data-en="Meet Our Team" data-ar="تعرف على فريقنا">Meet Our Team</h3>
+                <p data-en="The talented people behind our success" data-ar="الأشخاص الموهوبون وراء نجاحنا">The talented people behind our success</p>
+            </div>
+            <span class="team-cta-arrow">&rarr;</span>
+        </a>
+
+        <!-- Contact Section -->
+        <section id="contact" class="visible">
+            <div class="section-header">
+                <div class="section-label" data-en="Get in Touch" data-ar="تواصل معنا">Get in Touch</div>
+                <h2 class="section-title" data-en="Contact Us" data-ar="اتصل بنا">Contact Us</h2>
+                <p class="section-description" data-en="Ready to create something extraordinary?"
+                    data-ar="مستعد لإنشاء شيء استثنائي؟">Ready to create something extraordinary?</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </div>
+                        <div class="contact-text">
+                            <h4 data-en="Phone" data-ar="الهاتف">Phone</h4>
+                            <p>
+                                <a href="tel:+201115685076" style="color: inherit; text-decoration: none;">
+                                    +20 111 5685 076
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                        </div>
+                        <div class="contact-text">
+                            <h4 data-en="Email" data-ar="البريد الإلكتروني">Email</h4>
+                            <p>
+                                <a href="mailto:hashem.abrahim@gmail.com" style="color: inherit; text-decoration: none;">
+                                    hashem.abrahim@gmail.com
+                                </a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Follow Us Section -->
+                    <div class="social-section-inline">
+                        <h4 data-en="Follow Us" data-ar="تابعنا">Follow Us</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link" title="Instagram">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                                </svg>
+                            </a>
+                            <a href="#" class="social-link" title="TikTok">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form
+                    class="contact-form"
+                    id="contactForm"
+                    action="mailto:hashem.abrahim@gmail.com"
+                    method="POST"
+                    enctype="text/plain">
+                        <h3 class="contact-title">Let's get in touch!</h3>
+
+                        <div class="form-group">
+                            <input type="text" id="name" name="Name" required placeholder=" ">
+                            <label for="name" data-en="Your Name" data-ar="اسمك">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="Email" required placeholder=" ">
+                            <label for="email" data-en="Your Email" data-ar="بريدك الإلكتروني">Your Email</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="Subject" required placeholder=" ">
+                            <label for="subject" data-en="Subject" data-ar="الموضوع">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="Message" rows="4" required placeholder=" "></textarea>
+                            <label for="message" data-en="Your Message" data-ar="رسالتك">Your Message</label>
+                        </div>
+                        <button type="submit" class="form-submit-btn">
+                            <span data-en="Send Message" data-ar="إرسال الرسالة">Send Message</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="./Images/logo-icon.png" alt="Pixel Gate" class="footer-logo-img">
+                    <span>PIXEL GATE</span>
+                </div>
+                <p class="footer-tagline" data-en="Visualizing Authority" data-ar="نجسد الهيبة">Visualizing Authority
+                </p>
+                <p class="footer-copyright">&copy; 2025 Pixel Gate. <span data-en="All rights reserved."
+                        data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p>
+            </div>
+        </footer>
+
+        <!-- Dynamic Bottom Logo (transforms to arrow on scroll) -->
+        <div class="hero-bottom-logo dynamic-logo" id="dynamicLogo">
+            <img src="./Images/logo-icon.png" alt="Pixel Gate" class="logo-icon">
+            <svg class="arrow-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polyline points="18 15 12 9 6 15" />
+            </svg>
+        </div>
+    </div>
+
+    <!-- Media Lightbox -->
+    <div class="media-lightbox" id="mediaLightbox">
+        <div class="lightbox-overlay"></div>
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose">&times;</button>
+            <div id="lightboxMedia"></div>
+        </div>
+    </div>
+
+    <!-- Highlights Lightbox -->
+    <div class="hlx" id="hlx">
+        <div class="hlx__overlay" id="hlxOverlay"></div>
+        <div class="hlx__panel" role="dialog" aria-modal="true">
+            <button class="hlx__close" id="hlxClose" aria-label="Close">&times;</button>
+            <button class="hlx__nav hlx__nav--prev" id="hlxPrev" aria-label="Previous">&#10094;</button>
+            <button class="hlx__nav hlx__nav--next" id="hlxNext" aria-label="Next">&#10095;</button>
+            <div class="hlx__track" id="hlxTrack"></div>
+            <div class="hlx__dots" id="hlxDots"></div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
